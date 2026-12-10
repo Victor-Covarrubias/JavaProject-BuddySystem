@@ -1,0 +1,9 @@
+{
+    "java.project.referencedLibraries": [
+        "ProyectoFinal/lib/**/*.jar"
+    ],
+    "java.project.sourcePaths": [
+        "ProyectoFinal/src"
+    ],
+    "java.project.outputPath": "ProyectoFinal/build"
+}
